@@ -6,7 +6,7 @@ Content-Type: application/json
 #### Request Parameter (in JSON)
 | Parameter     | Type          | Required           | Description     |
 | ------------- | ------------- | ------------------ | --------------- |
-| messageText   | string        | :heavy_check_mark: | message content |
+| messageText   | string (max 255 char)        | :heavy_check_mark: | message content |
 
 #### Response Attribute (in JSON)
 | Attribute     | Type          | Nullable | Description                  |
