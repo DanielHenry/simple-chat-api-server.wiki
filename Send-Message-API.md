@@ -16,7 +16,7 @@ Content-Type: application/json
 ```json
 {
     "responseCode": 200,
-    "message": "Message has been saved!",
+    "message": "Message sent!",
     "errors": null,
     "data": null
 }
