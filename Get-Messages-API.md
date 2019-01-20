@@ -16,7 +16,7 @@ Content-Type: application/json
 | responseCode  | integer       | :x:      | 200 - success, 400 - failure |
 | message       | string        | :x:      | response's message. Message in here and chat message text are different|
 | errors  | array of string     | :heavy_check_mark: | array of error messages |
-| data  | array of message object | :heavy_check_mark: | content of message object are below |
+| data  | array of message object | :heavy_check_mark: | content of message object are below. Can be empty array. |
 ##### Message object
 | Attribute     | Type               | Nullable | Description                  |
 | ------------- | ------------------ | -------- | ---------------------------- |
