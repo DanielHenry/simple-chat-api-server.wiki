@@ -1,4 +1,4 @@
-## {url}/api/send-message
+## {url}/api/get-messages
 
 ### Example
 
@@ -8,7 +8,7 @@ Content-Type: application/json
 #### Request Body
 ```json
 {
-    "take": 10,
+    "take": 2,
     "skip": 0,
     "desc": true
 }
@@ -20,6 +20,15 @@ Content-Type: application/json
     "responseCode": 200,
     "message": "Messages successfully taken!",
     "errors": null,
-    "data": null
+    "data": [
+        {
+            "messageText": "hello world hehe!",
+            "timeDelivered": "2019-01-20 12:05:11"
+        },
+        {
+            "messageText": "hi from Indonesia!",
+            "timeDelivered": "2019-01-20 10:10:12"
+        }
+    ]
 }
 ```
